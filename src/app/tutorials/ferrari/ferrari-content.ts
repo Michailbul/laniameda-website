@@ -7,7 +7,7 @@
  * fetch them directly.
  */
 
-export const FERRARI_DOMAIN = "https://laniameda.space"
+export const FERRARI_DOMAIN = "https://laniameda.com"
 export const FERRARI_TUTORIAL_URL = `${FERRARI_DOMAIN}/ferrari`
 export const FERRARI_SKILL_FILENAME = "seedance-continuous-shots.skill.md"
 export const FERRARI_SKILL_HREF = `/skills/${FERRARI_SKILL_FILENAME}`

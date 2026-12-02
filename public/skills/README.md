@@ -1,7 +1,7 @@
 # Laniameda — Skill Downloads
 
 This folder serves packaged `.skill.zip` files via Vercel static hosting at
-`https://laniameda.space/skills/<filename>.skill.zip`.
+`https://laniameda.com/skills/<filename>.skill.zip`.
 
 ## Add a new skill
 

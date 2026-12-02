@@ -38,7 +38,7 @@ function HeroContent() {
 
 // Text-only link with a left-anchored underline that draws in on hover. No
 // button chrome, no fill. An absolute href gets the arrow nudge, since that
-// link leaves laniameda.space — the ecosystem subdomains keep the same tab,
+// link leaves laniameda.com — the ecosystem subdomains keep the same tab,
 // only third-party destinations open a new one.
 //
 // Pass `preview` to hang a live hover card off the link. The card frames the
@@ -148,24 +148,24 @@ function Header() {
           plus the wordmark overflow a phone on one line. */}
       <nav className="flex flex-wrap items-center gap-x-5 gap-y-3 sm:gap-x-7 md:gap-x-9">
         <NavLink
-          href="https://gallery.laniameda.space"
+          href="https://gallery.laniameda.com"
           label="Gallery"
           warm={navWarm}
           // The link goes to the root so it lands Michael in his vault when
           // he's signed in; the frame skips straight to the public view it
           // would redirect to anyway, saving the preview a hop.
           preview={{
-            src: "https://gallery.laniameda.space/misha.buloy/taste_profile/featured",
+            src: "https://gallery.laniameda.com/misha.buloy/taste_profile/featured",
             title: "Gallery · Taste profile",
             subtitle: "The work, the worlds behind it, and the archive underneath.",
           }}
         />
         <NavLink
-          href="https://studio.laniameda.space"
+          href="https://studio.laniameda.com"
           label="Studio"
           warm={navWarm}
           preview={{
-            src: "https://studio.laniameda.space",
+            src: "https://studio.laniameda.com",
             title: "Studio · Image Stitch",
             subtitle: "Crop, lock, stitch. A browser workspace for AI image workflows.",
           }}

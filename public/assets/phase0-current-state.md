@@ -211,7 +211,7 @@ AI generated documentaries, Mini series, education (via robot like avatar), Robo
 
 **2-3 minute cinematic shorts** created with generative AI tools. Follows families using robots to reclaim time for what matters — emotional cinematic storytelling, on scale.
 
-- [Laniameda](https://www.laniameda.space/) produces and promotes in AI filmmaking communities
+- [Laniameda](https://www.laniameda.com/) produces and promotes in AI filmmaking communities
 - Drives brand differentiation and respect.
 - Bi-weekly release schedule for consistent audience engagement
 

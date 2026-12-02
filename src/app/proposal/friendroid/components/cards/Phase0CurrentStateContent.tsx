@@ -136,7 +136,7 @@ export function Phase0CurrentStateContent() {
         <p className="text-zinc-600 dark:text-white/70 leading-relaxed max-w-2xl">
           At{" "}
           <LinkPreview
-            url="https://www.laniameda.space"
+            url="https://www.laniameda.com"
             className="font-bold bg-clip-text text-transparent bg-gradient-to-br from-purple-500 to-pink-500"
           >
             Laniameda
@@ -692,7 +692,7 @@ export function Phase0CurrentStateContent() {
                         <ul className="mt-2 space-y-1 text-[13px] text-zinc-600 dark:text-zinc-400">
                           <li className="flex items-start gap-2">
                             <span className="w-1.5 h-1.5 rounded-full bg-teal-500 dark:bg-teal-400 mt-1.5 shrink-0" />
-                            <a href="https://www.laniameda.space/" className="text-teal-600 dark:text-teal-400 underline underline-offset-4 hover:underline-offset-2 transition-all">Laniameda</a> produces and promotes in AI filmmaking communities
+                            <a href="https://www.laniameda.com/" className="text-teal-600 dark:text-teal-400 underline underline-offset-4 hover:underline-offset-2 transition-all">Laniameda</a> produces and promotes in AI filmmaking communities
                           </li>
                           <li className="flex items-start gap-2">
                             <span className="w-1.5 h-1.5 rounded-full bg-teal-500 dark:bg-teal-400 mt-1.5 shrink-0" />

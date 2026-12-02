@@ -27,7 +27,7 @@ This stage runs for approximately **4+1 weeks**. We aim for:
 
 We iterate and adjust formats continuously to achieve an average of **10K+ views** per piece. Target metrics will be defined in the creative package, and we optimize by switching formats until we hit those targets. Once achieved, we shift toward more valuable content types.
 
-At this stage, everything is done **manually** — no heavy AI automation. We test the pipeline by hand to learn what works and what doesn't. [Laniameda](https://www.laniameda.space/) fully covers content production and distribution.
+At this stage, everything is done **manually** — no heavy AI automation. We test the pipeline by hand to learn what works and what doesn't. [Laniameda](https://www.laniameda.com/) fully covers content production and distribution.
 
 ---
 
