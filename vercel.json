@@ -2,32 +2,32 @@
   "redirects": [
     {
       "source": "/andromeda",
-      "destination": "https://andromeda.laniameda.space",
+      "destination": "https://andromeda.laniameda.com",
       "permanent": false
     },
     {
       "source": "/andromeda/:path*",
-      "destination": "https://andromeda.laniameda.space",
+      "destination": "https://andromeda.laniameda.com",
       "permanent": false
     },
     {
       "source": "/gallery",
-      "destination": "https://gallery.laniameda.space",
+      "destination": "https://gallery.laniameda.com",
       "permanent": false
     },
     {
       "source": "/gallery/:path*",
-      "destination": "https://gallery.laniameda.space/:path*",
+      "destination": "https://gallery.laniameda.com/:path*",
       "permanent": false
     },
     {
       "source": "/studio",
-      "destination": "https://studio.laniameda.space",
+      "destination": "https://studio.laniameda.com",
       "permanent": false
     },
     {
       "source": "/studio/:path*",
-      "destination": "https://studio.laniameda.space/:path*",
+      "destination": "https://studio.laniameda.com/:path*",
       "permanent": false
     },
     {

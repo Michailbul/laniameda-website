@@ -170,7 +170,7 @@ Global: handheld micro-shake (or other space-specific motion) activates ONLY aft
 Add a portrait or detail reference image of the destination subject alongside the existing references — Seedance hallucinates faces and fine details aggressively if you don't ground them.
 
 **Full reference workflow** (annotated prompts, references, outputs):
-https://laniameda.space/ferrari
+https://laniameda.com/ferrari
 
 **Krea node graph for the reference project:**
 https://www.krea.ai/nodes/019d97f4-a851-733a-85bb-c30cb82325ee

@@ -40,7 +40,7 @@ type Row = Group["rows"][number];
 
 const useLatest = () => useQuery(api.seedancePrices.latest);
 const VIEW_KEY = "seedance-tracker:view";
-const STUDIO_URL = "https://fantasy-studio.laniameda.space";
+const STUDIO_URL = "https://fantasy-studio.laniameda.com";
 
 const money = (v: number) => (v >= 1 ? "$" + v.toFixed(2) : v >= 0.01 ? "$" + v.toFixed(4) : "$" + v.toFixed(5));
 const when = (ms: number) =>

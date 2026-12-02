@@ -44,7 +44,7 @@ Then redeploy.
 ## Test
 
 ```bash
-curl -X POST https://laniameda.space/api/newsletter \
+curl -X POST https://laniameda.com/api/newsletter \
   -H 'content-type: application/json' \
   -d '{"email":"resend-test@example.com","source":"manual-test"}'
 ```
